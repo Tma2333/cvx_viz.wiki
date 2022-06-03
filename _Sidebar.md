@@ -1,3 +1,5 @@
+Current version: v0.1.0
+
 ## Overview
 [Home](https://github.com/Tma2333/cvx_viz/wiki)
 
