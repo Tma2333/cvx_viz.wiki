@@ -5,7 +5,7 @@ Visualization configurations of the core modules. All derived module that inhere
 ## CvxOptViz
 | **Name** | **Expected Value** | **Default** | **Description** |
 |---|---|---|---|
-| max_iter | int | 5 |  |
+| max_iter | int | 5 | Number of update to animate. A very large max_iter could take too long to render. |
 | mode | Choice ('3d', '2d') | '3d' |  |
 | num_level_set | int | 20 |  |
 | x0_range | [int, int] | [-2, 2] |  |
@@ -38,7 +38,7 @@ Visualization configurations of the core modules. All derived module that inhere
 ## SubGradientDescent
 | **Name** | **Expected Value** | **Default** | **Description** |
 |---|---|---|---|
-| step_size | int, float | 1 |  |
+| step_size | int, float | 1 | Step size for each gradient update |
 
 Predefined Core Configuration
 
@@ -50,8 +50,8 @@ Predefined Core Configuration
 ## SubGradientDescentWithMomentum
 | **Name** | **Expected Value** | **Default** | **Description** |
 |---|---|---|---|
-| step_size | int, float | 1 |  |
-| beta | float | 0.01 | |
+| step_size | int, float | 1 | Step size for each gradient update |
+| beta | float | 0.01 | Step size for each momentum update |
 
 Predefined Core Configuration
 
@@ -64,7 +64,7 @@ Predefined Core Configuration
 ## ProjectedSubGradientDescent
 | **Name** | **Expected Value** | **Default** | **Description** |
 |---|---|---|---|
-| step_size | int, float | 1 |  |
+| step_size | int, float | 1 | Step size for each gradient update |
 
 Predefined Core Configuration
 
