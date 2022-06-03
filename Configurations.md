@@ -27,7 +27,7 @@ Visualization configurations of the core modules. All derived module that inhere
 | cam_phi | int | None | The polar angle i.e the angle between Z_AXIS and Camera through ORIGIN in radians. It will overwrite fixed_cam_preset. |
 | iilusion_rate | float | PI/15 | The rate at which the camera rotation illusion should operate. |
 | zaxis_rotation_rate | float | 1.0 | The rate at which the camera should rotate about the Z_AXIS. Negative rate means clockwise rotation. |
-| animation_run_time | int, float | 1 |  |
+| animation_run_time | int, float | 1 | Number of second take to anime each update. |
 | apply_constraints_2D | bool | False | Display feasible set on contour plot by set infeasible value to fmax. If constraints is not implemented NotImplementedError. |
 | apply_constraints_3D | bool | False | Display feasible set on surface plot by set infeasible value to fmax. If constraints is not implemented NotImplementedError. |
 | display_context | bool | False | Display numerical context information. If context is not implemented will throw a NotImplementedError. |
