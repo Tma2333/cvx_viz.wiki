@@ -8,7 +8,7 @@ Current Wiki version: [v0.1.0](https://github.com/Tma2333/cvx_viz/tree/v0.1.0)
 
 ## Reference
 
-[Parameters](https://github.com/Tma2333/cvx_viz/wiki/Parameters)
+[Configurations](https://github.com/Tma2333/cvx_viz/wiki/Configurations)
 
 [Comings soon]()
 
