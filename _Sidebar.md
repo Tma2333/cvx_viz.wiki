@@ -1,10 +1,10 @@
 Current Wiki version: [v0.1.0](https://github.com/Tma2333/cvx_viz/tree/v0.1.0)
 
-## Overview
+## Tutorial
 
 [Installation](https://github.com/Tma2333/cvx_viz/wiki/Installation)
 
-[Tutorial](https://github.com/Tma2333/cvx_viz/wiki/Tutorial)
+[Use Derived Module](https://github.com/Tma2333/cvx_viz/wiki/Use_Derived_Module)
 
 [Tips](https://github.com/Tma2333/cvx_viz/wiki/Tips)
 
