@@ -14,7 +14,7 @@ Current Wiki version: [v0.1.0](https://github.com/Tma2333/cvx_viz/tree/v0.1.0)
 
 [Configurations](https://github.com/Tma2333/cvx_viz/wiki/Configurations)
 
-[Comings soon]()
+[Derived Module](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module)
 
 ## Other
 [Raodmap](https://github.com/Tma2333/cvx_viz/wiki/Roadmap)
