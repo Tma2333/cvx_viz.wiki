@@ -4,6 +4,8 @@ Current Wiki version: [v0.1.0](https://github.com/Tma2333/cvx_viz/tree/v0.1.0)
 
 [Installation](https://github.com/Tma2333/cvx_viz/wiki/Installation)
 
+[Example](https://github.com/Tma2333/cvx_viz/wiki/Example)
+
 [Use Derived Module](https://github.com/Tma2333/cvx_viz/wiki/Use-Derived-Module)
 
 [Use Core Module](https://github.com/Tma2333/cvx_viz/wiki/Use-Core-Module)
