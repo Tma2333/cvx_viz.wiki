@@ -1,1 +1,2 @@
-# Coming soon™️ 
+# Gradient Descent Algorithm
+## Gradient Subgradient Descent
