@@ -5,7 +5,7 @@
   - [Projected Gradient Descent](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#projected-gradient-descent)
 
 # Gradient Descent Algorithm
-## Gradient Subgradient Descent
+## Gradient Subgradient Descent [⬆️](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#index)
 ```from cvx_viz import SubGradientDescent```
 ### Required Method:
 **`fx(self, x1, x2)`**
@@ -29,7 +29,7 @@ Method to evaluate `fx`'s gradient or subgraident value. It only need to be able
 > return:<br>
 > &emsp; `numpy.array(shape (2,))` <br>
 
-## Gradient Subgradient Descent with Momentum
+## Gradient Subgradient Descent with Momentum [⬆️](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#index)
 ```from cvx_viz import SubGradientDescentWithMomentum```
 ### Required Method:
 **`fx(self, x1, x2)`**
@@ -54,7 +54,7 @@ Method to evaluate `fx`'s gradient or subgraident value. It only need to be able
 > &emsp; `numpy.array(shape (2,))` <br>
 
 
-## Projected Gradient Descent
+## Projected Gradient Descent [⬆️](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#index)
 ```from cvx_viz import ProjectedSubGradientDescent```
 ### Required Method:
 **`fx(self, x1, x2)`**
