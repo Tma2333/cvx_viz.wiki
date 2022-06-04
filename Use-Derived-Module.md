@@ -41,7 +41,9 @@ def dfx(self, x1, x2):
     dx2 = 0.1 * (2 * (x1**2 + x2 - 1.1) + 4 * x2 * (x1 + x2**2 - 0.7))
     return np.array([dx1, dx2])
 ```
-`SubGradientDescent` require you to overwrite `fx` and `dfx` methods. `fx` is a method to evaluate the function value you wish to plot. `dfx` is a method to evaluate the gradient or subgradient value of the function. As you might notice, this method are a class method. Since you are directly overwrite the class method, it is necessary to include `self` as part of argument. You can find the minimum requirement to use this derived module [here](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module). Note: `fx` need to be able process both single `float` input or an `np.ndarray` vectorized input. 
+`SubGradientDescent` require you to overwrite `fx` and `dfx` methods. `fx` is a method to evaluate the function value you wish to plot. `dfx` is a method to evaluate the gradient or subgradient value of the function. 
+
+As you might notice, this method are a class method. Since you are directly overwrite the class method, it is necessary to include `self` as part of argument. You can find the minimum requirement to use this derived module [here](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module). Note: `fx` need to be able process both single `float` input or an `np.ndarray` vectorized input. 
 
 ```Python
 SubGradientDescent.fx = fx
