@@ -1,8 +1,8 @@
 # Index
 - [Gradient Descent Algorithm](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#gradient-descent-algorithm)
-  - [Gradient Subgradient Descent](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#gradient-subgradient-descent)
-  - [Gradient Subgradient Descent with Momentum](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#gradient-subgradient-descent-with-momentum)
-  - [Projected Gradient Descent](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#projected-gradient-descent)
+  - [Gradient Subgradient Descent](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#gradient-subgradient-descent-%EF%B8%8F)
+  - [Gradient Subgradient Descent with Momentum](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#gradient-subgradient-descent-with-momentum-%EF%B8%8F)
+  - [Projected Gradient Descent](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#projected-gradient-descent-%EF%B8%8F)
 
 # Gradient Descent Algorithm
 ## Gradient Subgradient Descent [⬆️](https://github.com/Tma2333/cvx_viz/wiki/Derived-Module#index)
